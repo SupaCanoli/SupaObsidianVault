@@ -135,6 +135,11 @@
       "x": 0,
       "y": -20,
       "mode": "grid"
+    },
+    "Full Multiverse Relevance/Important Characters/Supardi Pramono.md": {
+      "x": -0.01056644323939615,
+      "y": -19.904913863833762,
+      "mode": "exact"
     }
   },
   "orbit_pins": {},
@@ -332,8 +337,8 @@
       "y": -20
     },
     "Full Multiverse Relevance/Important Characters/Supardi Pramono.md": {
-      "x": -9.118833176934995,
-      "y": -19.93841255286615
+      "x": -0.01056644323939615,
+      "y": -19.904913863833762
     }
   },
   "saved_layout_settings": {
@@ -502,6 +507,11 @@
       "x": 0,
       "y": -20,
       "mode": "grid"
+    },
+    "Full Multiverse Relevance/Important Characters/Supardi Pramono.md": {
+      "x": -0.01056644323939615,
+      "y": -19.904913863833762,
+      "mode": "exact"
     }
   },
   "saved_layout_orbit_pins": {},
@@ -535,7 +545,7 @@
   "groups": [
     {
       "id": "group_mu7kmfix_ptu4y0",
-      "query": "name:Pramono Supardi",
+      "query": "name:Supardi Pramono",
       "color": "#9705e6",
       "enabled": true
     },
@@ -623,9 +633,9 @@
     "export_static_html_path": ""
   },
   "view_state": {
-    "pan_x": 2.7577829540704073,
-    "pan_y": -28.758692819875186,
-    "zoom": 2.4759631762948113,
+    "pan_x": 47.29737329383496,
+    "pan_y": -35.401161125405395,
+    "zoom": 2.210681407406082,
     "side_panel_sections": {
       "search": false,
       "selection": false,
@@ -633,7 +643,7 @@
       "physics": false,
       "groups": false,
       "lists": false,
-      "layout": false
+      "layout": true
     }
   }
 }
