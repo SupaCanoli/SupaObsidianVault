@@ -1,6 +1,7 @@
 ---
 aliases:
   - Director Livius
+  - Dr. Livius
 tags:
   - StrongarmCorpEmployee
 ---
